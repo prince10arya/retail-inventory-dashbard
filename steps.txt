@@ -1,0 +1,8 @@
+first install python in ur system if u don't have
+
+step 1: python -m venv venv
+step 2: venv/Scripts/activate
+
+step 3: pip install numpy pandas statsmodels streamlit plotly
+
+step 4: streamlit run app.py
